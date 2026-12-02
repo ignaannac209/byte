@@ -1,0 +1,508 @@
+{
+ "es": {
+  "lang": "es",
+  "logoLabel": "BYTE, inicio",
+  "menuLabel": "Menú",
+  "navLabel": "Navegación principal",
+  "solutionsLabel": "Soluciones",
+  "megaKicker": "PORTAFOLIO BYTE",
+  "megaTitle": "Soluciones por industria",
+  "megaClose": "Cerrar",
+  "groups": [
+   {
+    "label": "Instituciones financieras",
+    "href": "/instituciones-financieras",
+    "links": [
+     {
+      "label": "Core Bancario",
+      "href": "/core-bancario"
+     },
+     {
+      "label": "ERP SEF",
+      "href": "/erp-financiero"
+     },
+     {
+      "label": "jTeller",
+      "href": "/jteller"
+     },
+     {
+      "label": "Consensus",
+      "href": "/consensus"
+     },
+     {
+      "label": "IMG",
+      "href": "/recaudo-de-pagos"
+     },
+     {
+      "label": "Agentes corresponsales",
+      "href": "/agentes-bancarios"
+     },
+     {
+      "label": "Originador de créditos",
+      "href": "/originador-de-creditos"
+     }
+    ],
+    "viewLabel": "Ver industria"
+   },
+   {
+    "label": "Redes, Cámaras y Procesadores",
+    "href": "/camaras-y-redes-de-pago",
+    "links": [
+     {
+      "label": "Consensus · Conciliación",
+      "href": "/camaras-y-redes-de-pago/consensus"
+     },
+     {
+      "label": "Consensus · Trazabilidad",
+      "href": "/camaras-y-redes-de-pago/trazabilidad"
+     },
+     {
+      "label": "IMG",
+      "href": "/camaras-y-redes-de-pago/img"
+     },
+     {
+      "label": "Hub de pagos",
+      "href": "/camaras-y-redes-de-pago/hub-de-pagos"
+     },
+     {
+      "label": "BCOM · Comisiones",
+      "href": "/camaras-y-redes-de-pago/bcom"
+     }
+    ],
+    "viewLabel": "Ver industria"
+   },
+   {
+    "label": "Aerolíneas",
+    "href": "/aerolineas",
+    "links": [
+     {
+      "label": "Consensus · Conciliación",
+      "href": "/aerolineas/consensus"
+     }
+    ],
+    "viewLabel": "Ver industria"
+   },
+   {
+    "label": "Telecomunicaciones",
+    "href": "/telecomunicaciones",
+    "links": [
+     {
+      "label": "IMG · Recaudo",
+      "href": "/telecomunicaciones/img"
+     },
+     {
+      "label": "Consensus · Conciliación",
+      "href": "/telecomunicaciones/consensus"
+     },
+     {
+      "label": "BCOM · Comisiones de ventas",
+      "href": "/telecomunicaciones/bcom"
+     }
+    ],
+    "viewLabel": "Ver industria"
+   }
+  ],
+  "navSeq": [
+   "link",
+   "solutions",
+   "link",
+   "link"
+  ],
+  "links": [
+   {
+    "label": "Industrias",
+    "href": "/#industrias",
+    "cta": false
+   },
+   {
+    "label": "Nosotros",
+    "href": "/nosotros",
+    "cta": false
+   },
+   {
+    "label": "Contáctenos",
+    "href": "/#conversemos",
+    "cta": true
+   }
+  ],
+  "langLabel": "Idioma",
+  "footer": {
+   "logoLabel": "BYTE, inicio corporativo",
+   "eyebrow": "NUESTRO PORTAFOLIO",
+   "title": "Soluciones por industria.",
+   "text": "Encuentre la solución para su operación.",
+   "contactTitle": "Conversemos",
+   "email": "ventas@bytesw.com",
+   "support": {
+    "label": "Soporte a clientes",
+    "href": "https://sd-byte.atlassian.net/servicedesk/customer/portal/"
+   },
+   "industries": [
+    {
+     "label": "Instituciones financieras",
+     "href": "/instituciones-financieras",
+     "links": [
+      {
+       "label": "Core Bancario",
+       "href": "/core-bancario"
+      },
+      {
+       "label": "ERP SEF",
+       "href": "/erp-financiero"
+      },
+      {
+       "label": "jTeller",
+       "href": "/jteller"
+      },
+      {
+       "label": "Consensus",
+       "href": "/consensus"
+      },
+      {
+       "label": "IMG",
+       "href": "/recaudo-de-pagos"
+      },
+      {
+       "label": "Agentes corresponsales",
+       "href": "/agentes-bancarios"
+      },
+      {
+       "label": "Originador de créditos",
+       "href": "/originador-de-creditos"
+      }
+     ],
+     "viewLabel": "Ver industria"
+    },
+    {
+     "label": "Redes, Cámaras y Procesadores",
+     "href": "/camaras-y-redes-de-pago",
+     "links": [
+      {
+       "label": "Consensus · Conciliación",
+       "href": "/camaras-y-redes-de-pago/consensus"
+      },
+      {
+       "label": "Consensus · Trazabilidad",
+       "href": "/camaras-y-redes-de-pago/trazabilidad"
+      },
+      {
+       "label": "IMG",
+       "href": "/camaras-y-redes-de-pago/img"
+      },
+      {
+       "label": "Hub de pagos",
+       "href": "/camaras-y-redes-de-pago/hub-de-pagos"
+      },
+      {
+       "label": "BCOM · Comisiones",
+       "href": "/camaras-y-redes-de-pago/bcom"
+      }
+     ],
+     "viewLabel": "Ver industria"
+    },
+    {
+     "label": "Aerolíneas",
+     "href": "/aerolineas",
+     "links": [
+      {
+       "label": "Consensus · Conciliación",
+       "href": "/aerolineas/consensus"
+      }
+     ],
+     "viewLabel": "Ver industria"
+    },
+    {
+     "label": "Telecomunicaciones",
+     "href": "/telecomunicaciones",
+     "links": [
+      {
+       "label": "IMG · Recaudo",
+       "href": "/telecomunicaciones/img"
+      },
+      {
+       "label": "Consensus · Conciliación",
+       "href": "/telecomunicaciones/consensus"
+      },
+      {
+       "label": "BCOM · Comisiones de ventas",
+       "href": "/telecomunicaciones/bcom"
+      }
+     ],
+     "viewLabel": "Ver industria"
+    }
+   ],
+   "copyright": "© 2026 BYTE. Todos los derechos reservados.",
+   "bottomLinks": [
+    {
+     "label": "Todas las industrias",
+     "href": "/#industrias"
+    },
+    {
+     "label": "Nosotros",
+     "href": "/nosotros"
+    },
+    {
+     "label": "Términos de uso",
+     "href": "/terminos-y-condiciones"
+    },
+    {
+     "label": "Política de datos",
+     "href": "/politica-de-datos"
+    }
+   ]
+  }
+ },
+ "en": {
+  "lang": "en",
+  "logoLabel": "BYTE, home",
+  "menuLabel": "Menu",
+  "navLabel": "Main navigation",
+  "solutionsLabel": "Solutions",
+  "megaKicker": "BYTE PORTFOLIO",
+  "megaTitle": "Solutions by industry",
+  "megaClose": "Close",
+  "groups": [
+   {
+    "label": "Financial institutions",
+    "href": "/en/financial-institutions",
+    "links": [
+     {
+      "label": "Core Banking",
+      "href": "/en/core-banking"
+     },
+     {
+      "label": "ERP SEF",
+      "href": "/en/financial-erp"
+     },
+     {
+      "label": "jTeller",
+      "href": "/en/jteller"
+     },
+     {
+      "label": "Consensus",
+      "href": "/en/consensus"
+     },
+     {
+      "label": "IMG",
+      "href": "/en/payment-collection"
+     },
+     {
+      "label": "Agent Banking",
+      "href": "/en/agent-banking"
+     },
+     {
+      "label": "Loan Origination",
+      "href": "/en/loan-origination"
+     }
+    ],
+    "viewLabel": "View industry"
+   },
+   {
+    "label": "Networks, Clearing Houses and Processors",
+    "href": "/en/payment-networks",
+    "links": [
+     {
+      "label": "Consensus · Reconciliation",
+      "href": "/en/payment-networks/consensus"
+     },
+     {
+      "label": "Consensus · Traceability",
+      "href": "/en/payment-networks/traceability"
+     },
+     {
+      "label": "IMG",
+      "href": "/en/payment-networks/img"
+     },
+     {
+      "label": "Payment Hub",
+      "href": "/en/payment-networks/payment-hub"
+     },
+     {
+      "label": "BCOM · Commissions",
+      "href": "/en/payment-networks/bcom"
+     }
+    ],
+    "viewLabel": "View industry"
+   },
+   {
+    "label": "Airlines",
+    "href": "/en/airlines",
+    "links": [
+     {
+      "label": "Consensus · Reconciliation",
+      "href": "/en/airlines/consensus"
+     }
+    ],
+    "viewLabel": "View industry"
+   },
+   {
+    "label": "Telecommunications",
+    "href": "/en/telecommunications",
+    "links": [
+     {
+      "label": "IMG · Payment Collection",
+      "href": "/en/telecommunications/img"
+     },
+     {
+      "label": "Consensus · Reconciliation",
+      "href": "/en/telecommunications/consensus"
+     },
+     {
+      "label": "BCOM · Sales Commissions",
+      "href": "/en/telecommunications/bcom"
+     }
+    ],
+    "viewLabel": "View industry"
+   }
+  ],
+  "navSeq": [
+   "link",
+   "solutions",
+   "link",
+   "link"
+  ],
+  "links": [
+   {
+    "label": "Industries",
+    "href": "/en#industries",
+    "cta": false
+   },
+   {
+    "label": "About us",
+    "href": "/en/about-us",
+    "cta": false
+   },
+   {
+    "label": "Contact us",
+    "href": "/en#contact",
+    "cta": true
+   }
+  ],
+  "langLabel": "Language",
+  "footer": {
+   "logoLabel": "BYTE, corporate home",
+   "eyebrow": "OUR PORTFOLIO",
+   "title": "Solutions by industry.",
+   "text": "Find the right solution for your operations.",
+   "contactTitle": "Let's talk",
+   "email": "ventas@bytesw.com",
+   "support": {
+    "label": "Customer support",
+    "href": "https://sd-byte.atlassian.net/servicedesk/customer/portal/"
+   },
+   "industries": [
+    {
+     "label": "Financial institutions",
+     "href": "/en/financial-institutions",
+     "links": [
+      {
+       "label": "Core Banking",
+       "href": "/en/core-banking"
+      },
+      {
+       "label": "ERP SEF",
+       "href": "/en/financial-erp"
+      },
+      {
+       "label": "jTeller",
+       "href": "/en/jteller"
+      },
+      {
+       "label": "Consensus",
+       "href": "/en/consensus"
+      },
+      {
+       "label": "IMG",
+       "href": "/en/payment-collection"
+      },
+      {
+       "label": "Agent Banking",
+       "href": "/en/agent-banking"
+      },
+      {
+       "label": "Loan Origination",
+       "href": "/en/loan-origination"
+      }
+     ],
+     "viewLabel": "View industry"
+    },
+    {
+     "label": "Networks, Clearing Houses and Processors",
+     "href": "/en/payment-networks",
+     "links": [
+      {
+       "label": "Consensus · Reconciliation",
+       "href": "/en/payment-networks/consensus"
+      },
+      {
+       "label": "Consensus · Traceability",
+       "href": "/en/payment-networks/traceability"
+      },
+      {
+       "label": "IMG",
+       "href": "/en/payment-networks/img"
+      },
+      {
+       "label": "Payment Hub",
+       "href": "/en/payment-networks/payment-hub"
+      },
+      {
+       "label": "BCOM · Commissions",
+       "href": "/en/payment-networks/bcom"
+      }
+     ],
+     "viewLabel": "View industry"
+    },
+    {
+     "label": "Airlines",
+     "href": "/en/airlines",
+     "links": [
+      {
+       "label": "Consensus · Reconciliation",
+       "href": "/en/airlines/consensus"
+      }
+     ],
+     "viewLabel": "View industry"
+    },
+    {
+     "label": "Telecommunications",
+     "href": "/en/telecommunications",
+     "links": [
+      {
+       "label": "IMG · Payment Collection",
+       "href": "/en/telecommunications/img"
+      },
+      {
+       "label": "Consensus · Reconciliation",
+       "href": "/en/telecommunications/consensus"
+      },
+      {
+       "label": "BCOM · Sales Commissions",
+       "href": "/en/telecommunications/bcom"
+      }
+     ],
+     "viewLabel": "View industry"
+    }
+   ],
+   "copyright": "© 2026 BYTE. All rights reserved.",
+   "bottomLinks": [
+    {
+     "label": "All industries",
+     "href": "/en#industries"
+    },
+    {
+     "label": "About us",
+     "href": "/en/about-us"
+    },
+    {
+     "label": "Terms of use",
+     "href": "/en/terms-and-conditions"
+    },
+    {
+     "label": "Privacy policy",
+     "href": "/en/privacy-policy"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,760 @@
+{
+ "es": {
+  "hero": {
+   "eyebrow": "Software para operaciones críticas",
+   "titleParts": [
+    {
+     "text": "Convertimos proyectos críticos en operaciones exitosas mediante",
+     "em": false
+    },
+    {
+     "text": "software confiable.",
+     "em": true
+    }
+   ],
+   "lead": "Soluciones de banca, pagos, conciliación y comisiones para instituciones financieras, redes, aerolíneas y empresas de telecomunicaciones.",
+   "cta": {
+    "label": "Quiero un demo",
+    "href": "/#conversemos"
+   }
+  },
+  "evidence": {
+   "eyebrow": "Experiencia que permanece",
+   "title": "Confianza para operar. Capacidad para evolucionar.",
+   "stats": [
+    {
+     "value": "Desde 1989",
+     "label": "Desarrollando software"
+    },
+    {
+     "value": "19",
+     "label": "Países"
+    },
+    {
+     "value": "+75",
+     "label": "Clientes"
+    },
+    {
+     "value": "+30 años",
+     "label": "De relación con nuestros clientes"
+    }
+   ]
+  },
+  "industries": {
+   "id": "industrias",
+   "eyebrow": "Experiencia por industria",
+   "title": "Su industria. Nuestro punto de partida.",
+   "intro": "Seleccione su industria y explore cómo BYTE puede acompañar su operación.",
+   "tiles": [
+    {
+     "href": "/instituciones-financieras",
+     "img": "/assets/industria-finanzas-atencion-v59.webp",
+     "alt": "Instituciones financieras",
+     "position": "",
+     "title": "Instituciones financieras",
+     "text": "Core Bancario, ERP, canales y conciliación para conectar la operación de su institución."
+    },
+    {
+     "href": "/camaras-y-redes-de-pago",
+     "img": "/assets/industria-redes-comercio-azul-v59.webp",
+     "alt": "Persona usando su celular en un comercio moderno, con conexiones discretas entre instituciones y medios de pago.",
+     "position": "center center",
+     "title": "Redes, Cámaras y Procesadores",
+     "text": "Interoperabilidad, trazabilidad y conciliación de transacciones, con gestión de comisiones."
+    },
+    {
+     "href": "/aerolineas",
+     "img": "/assets/industria-aerolineas-v59.webp",
+     "alt": "Aerolíneas",
+     "position": "",
+     "title": "Aerolíneas",
+     "text": "Conciliación de pagos por venta de boletos y liquidaciones, con información de IATA y BSP."
+    },
+    {
+     "href": "/telecomunicaciones",
+     "img": "/assets/industria-telecom-v59.webp",
+     "alt": "Telecomunicaciones",
+     "position": "",
+     "title": "Telecomunicaciones",
+     "text": "Recaudo conectado al BSS, conciliación de pagos y comisiones de ventas B2B y B2C."
+    }
+   ]
+  },
+  "portfolio": {
+   "id": "tablero-soluciones",
+   "eyebrow": "UNA VISIÓN DEL PORTAFOLIO",
+   "title": "Encuentre su solución. Vea cómo se complementan.",
+   "intro": "Explore las soluciones de BYTE según su industria y acceda al detalle de cada una.",
+   "kicker": "BYTE · SOLUCIONES EMPRESARIALES",
+   "boardTitle": "Ecosistema de soluciones",
+   "mode": "Vista del portafolio",
+   "filterLabel": "Filtrar soluciones por industria",
+   "filters": [
+    {
+     "id": "all",
+     "label": "Todas",
+     "statusLabel": "Todas las industrias"
+    },
+    {
+     "id": "bank",
+     "label": "Banca",
+     "statusLabel": "Instituciones financieras"
+    },
+    {
+     "id": "net",
+     "label": "Redes, Cámaras y Procesadores",
+     "statusLabel": "Redes, Cámaras y Procesadores"
+    },
+    {
+     "id": "air",
+     "label": "Aerolíneas",
+     "statusLabel": "Aerolíneas"
+    },
+    {
+     "id": "tel",
+     "label": "Telecomunicaciones",
+     "statusLabel": "Telecomunicaciones"
+    }
+   ],
+   "statusSuffix": " · Explore cada solución en su contexto.",
+   "cards": [
+    {
+     "industries": [
+      "bank"
+     ],
+     "category": "Operación financiera",
+     "title": "Core Bancario",
+     "text": "Clientes, créditos, depósitos y operación internacional.",
+     "routesLabel": "Explore Core Bancario por industria",
+     "routes": [
+      {
+       "industry": "bank",
+       "label": "Banca",
+       "href": "/core-bancario"
+      }
+     ],
+     "icon": "<svg focusable=\"false\" viewBox=\"0 0 120 88\"><ellipse cx=\"63\" cy=\"73\" fill=\"#e8edf3\" rx=\"36\" ry=\"5\"></ellipse><path d=\"M41 56C40 34 65 14 91 12c-1 27-20 51-43 52Z\" fill=\"#0f5ba8\"></path><path d=\"M64 21c9-5 18-8 27-9-1 9-4 19-9 27Z\" fill=\"#0b2a55\"></path><circle cx=\"67\" cy=\"37\" fill=\"white\" r=\"10\"></circle><circle cx=\"67\" cy=\"37\" fill=\"#0f5ba8\" r=\"5\"></circle><path d=\"M42 41 27 47l-3 18 19-8M61 62l-6 16 18-3 7-18\" fill=\"#0b2a55\"></path><path d=\"M40 60c-12-1-18 7-21 20 13-3 21-9 20-20\" fill=\"#ffb12b\"></path><path d=\"M35 65c-5 1-8 4-10 9 5-2 8-5 10-9\" fill=\"#fff1c8\"></path><path d=\"m100 20 2-5 2 5 5 2-5 2-2 5-2-5-5-2Z\" fill=\"#ffb12b\"></path></svg>"
+    },
+    {
+     "industries": [
+      "bank"
+     ],
+     "category": "Gestión financiera",
+     "title": "ERP SEF",
+     "text": "Contabilidad, auxiliares y gestión administrativa.",
+     "routesLabel": "Explore ERP SEF por industria",
+     "routes": [
+      {
+       "industry": "bank",
+       "label": "Banca",
+       "href": "/erp-financiero"
+      }
+     ],
+     "icon": "<svg focusable=\"false\" viewBox=\"0 0 120 88\"><ellipse cx=\"63\" cy=\"74\" fill=\"#e8edf3\" rx=\"40\" ry=\"5\"></ellipse><rect fill=\"#0b2a55\" rx=\"4\" x=\"24\" y=\"47\"></rect><rect fill=\"#0f5ba8\" rx=\"4\" x=\"47\" y=\"35\"></rect><rect fill=\"#0b2a55\" rx=\"4\" x=\"70\" y=\"21\"></rect><path d=\"M20 39 46 23l16 3L95 9\" fill=\"none\" stroke=\"#0f5ba8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"5\"></path><path d=\"m83 9 14-2-3 14\" fill=\"none\" stroke=\"#ffb12b\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"5\"></path><circle cx=\"98\" cy=\"57\" fill=\"#ffb12b\" r=\"13\"></circle><path d=\"M98 49v16M102 51h-6a3 3 0 0 0 0 6h4a3 3 0 0 1 0 6h-6\" fill=\"none\" stroke=\"#0b2a55\" stroke-linecap=\"round\" stroke-width=\"2\"></path></svg>"
+    },
+    {
+     "industries": [
+      "bank"
+     ],
+     "category": "Atención en agencias",
+     "title": "jTeller",
+     "text": "Caja, efectivo, autorizaciones y cuadres.",
+     "routesLabel": "Explore jTeller por industria",
+     "routes": [
+      {
+       "industry": "bank",
+       "label": "Banca",
+       "href": "/jteller"
+      }
+     ],
+     "icon": "<svg focusable=\"false\" viewBox=\"0 0 120 88\"><ellipse cx=\"61\" cy=\"75\" fill=\"#e8edf3\" rx=\"42\" ry=\"5\"></ellipse><circle cx=\"35\" cy=\"29\" fill=\"#0b2a55\" r=\"11\"></circle><path d=\"M17 59c0-25 36-25 36 0Z\" fill=\"#0f5ba8\"></path><circle cx=\"81\" cy=\"36\" fill=\"#0f5ba8\" r=\"9\"></circle><path d=\"M65 64c0-23 32-23 32 0Z\" fill=\"#0b2a55\"></path><rect fill=\"#0b2a55\" rx=\"5\" x=\"15\" y=\"61\"></rect><path d=\"M54 12h38a7 7 0 0 1 7 7v6a7 7 0 0 1-7 7H68l-10 8v-8h-4a7 7 0 0 1-7-7v-6a7 7 0 0 1 7-7\" fill=\"#ffb12b\"></path><circle cx=\"62\" cy=\"22\" fill=\"#0b2a55\" r=\"2\"></circle><circle cx=\"73\" cy=\"22\" fill=\"#0b2a55\" r=\"2\"></circle><circle cx=\"84\" cy=\"22\" fill=\"#0b2a55\" r=\"2\"></circle></svg>"
+    },
+    {
+     "industries": [
+      "bank"
+     ],
+     "category": "Puntos de atención",
+     "title": "Agentes corresponsales",
+     "text": "Convenios, transacciones y control de la red.",
+     "routesLabel": "Explore Agentes corresponsales por industria",
+     "routes": [
+      {
+       "industry": "bank",
+       "label": "Banca",
+       "href": "/agentes-bancarios"
+      }
+     ],
+     "icon": "<svg focusable=\"false\" viewBox=\"0 0 120 88\"><path d=\"M22 19h72l9 21H13Z\" fill=\"#0b2a55\"></path><path d=\"M16 42h80v34H16Z\" fill=\"#0f5ba8\"></path><path d=\"M16 40c4 8 13 8 18 0 4 8 13 8 18 0 4 8 13 8 18 0 4 8 13 8 22 0\" fill=\"none\" stroke=\"white\" stroke-width=\"2\"></path><path d=\"M30 53h18v23H30\" fill=\"white\"></path><path d=\"M85 45c-25 0-21 29 0 41 21-12 25-41 0-41\" fill=\"#ffb12b\"></path><circle cx=\"85\" cy=\"58\" fill=\"white\" r=\"7\"></circle></svg>"
+    },
+    {
+     "industries": [
+      "bank"
+     ],
+     "category": "Proceso de crédito",
+     "title": "Originador de créditos",
+     "text": "Precalificación, análisis, formalización y desembolso.",
+     "routesLabel": "Explore Originador de créditos por industria",
+     "routes": [
+      {
+       "industry": "bank",
+       "label": "Banca",
+       "href": "/originador-de-creditos"
+      }
+     ],
+     "icon": "<svg focusable=\"false\" viewBox=\"0 0 120 88\"><rect fill=\"#0f5ba8\" rx=\"7\" x=\"25\" y=\"9\"></rect><path d=\"M37 24h31M37 37h25M37 50h18\" stroke=\"white\" stroke-linecap=\"round\" stroke-width=\"5\"></path><path d=\"m61 66 24-28c6-7 17 2 11 9L72 75l-15 6Z\" fill=\"#ffb12b\"></path><path d=\"m82 42 9 8\" stroke=\"white\" stroke-width=\"2\"></path></svg>"
+    },
+    {
+     "industries": [
+      "bank",
+      "net",
+      "tel"
+     ],
+     "category": "Integración y recaudo",
+     "title": "IMG",
+     "text": "Conexiones, flujos del negocio y control transaccional.",
+     "routesLabel": "Explore IMG por industria",
+     "routes": [
+      {
+       "industry": "bank",
+       "label": "Banca",
+       "href": "/recaudo-de-pagos"
+      },
+      {
+       "industry": "net",
+       "label": "Redes",
+       "href": "/camaras-y-redes-de-pago/img"
+      },
+      {
+       "industry": "tel",
+       "label": "Telecomunicaciones",
+       "href": "/telecomunicaciones/img"
+      }
+     ],
+     "icon": "<svg focusable=\"false\" viewBox=\"0 0 120 88\"><path d=\"M29 64C6 64 5 35 26 32c2-27 42-31 51-8 27-4 39 38 11 40Z\" fill=\"#0f5ba8\"></path><path d=\"M42 69V42m-9 9 9-10 9 10M70 42v27m-9-9 9 10 9-10\" fill=\"none\" stroke=\"#ffb12b\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"6\"></path></svg>"
+    },
+    {
+     "industries": [
+      "bank",
+      "net",
+      "air",
+      "tel"
+     ],
+     "category": "Conciliación y trazabilidad",
+     "title": "Consensus",
+     "text": "Cruce de registros, diferencias y seguimiento de transacciones.",
+     "routesLabel": "Explore Consensus por industria",
+     "routes": [
+      {
+       "industry": "bank",
+       "label": "Banca",
+       "href": "/consensus"
+      },
+      {
+       "industry": "net",
+       "label": "Redes · Conciliación",
+       "href": "/camaras-y-redes-de-pago/consensus"
+      },
+      {
+       "industry": "net",
+       "label": "Redes · Trazabilidad",
+       "href": "/camaras-y-redes-de-pago/trazabilidad"
+      },
+      {
+       "industry": "air",
+       "label": "Aerolíneas",
+       "href": "/aerolineas/consensus"
+      },
+      {
+       "industry": "tel",
+       "label": "Telecomunicaciones",
+       "href": "/telecomunicaciones/consensus"
+      }
+     ],
+     "icon": "<svg focusable=\"false\" viewBox=\"0 0 120 88\"><ellipse cx=\"62\" cy=\"75\" fill=\"#e8edf3\" rx=\"40\" ry=\"5\"></ellipse><path d=\"M20 24c22 0 19 23 40 23M20 66c22 0 19-23 40-23M65 45h31\" fill=\"none\" stroke=\"#0f5ba8\" stroke-linecap=\"round\" stroke-width=\"7\"></path><circle cx=\"20\" cy=\"24\" fill=\"#0b2a55\" r=\"9\"></circle><circle cx=\"20\" cy=\"66\" fill=\"#0b2a55\" r=\"9\"></circle><circle cx=\"72\" cy=\"45\" fill=\"#0b2a55\" r=\"23\"></circle><path d=\"m60 45 8 8 17-18\" fill=\"none\" stroke=\"#ffb12b\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"6\"></path><circle cx=\"105\" cy=\"45\" fill=\"#ffb12b\" r=\"5\"></circle></svg>"
+    },
+    {
+     "industries": [
+      "net",
+      "tel"
+     ],
+     "category": "Gestión de comisiones",
+     "title": "BCOM",
+     "text": "Planes, acuerdos, cálculo y detalle de liquidaciones.",
+     "routesLabel": "Explore BCOM por industria",
+     "routes": [
+      {
+       "industry": "net",
+       "label": "Redes",
+       "href": "/camaras-y-redes-de-pago/bcom"
+      },
+      {
+       "industry": "tel",
+       "label": "Telecomunicaciones",
+       "href": "/telecomunicaciones/bcom"
+      }
+     ],
+     "icon": "<svg aria-hidden=\"true\" viewBox=\"0 0 32 32\"><path d=\"M5 8h8m6 0h8M5 24h8m6 0h8M16 11v10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></path><circle cx=\"16\" cy=\"8\" fill=\"none\" r=\"4\" stroke=\"currentColor\" stroke-width=\"2\"></circle><circle cx=\"16\" cy=\"24\" fill=\"none\" r=\"4\" stroke=\"currentColor\" stroke-width=\"2\"></circle></svg>"
+    },
+    {
+     "industries": [
+      "net"
+     ],
+     "category": "IMG + Consensus",
+     "title": "Hub de pagos",
+     "text": "Flujos transaccionales y conciliación en una solución integrada.",
+     "routesLabel": "Explore Hub de pagos por industria",
+     "routes": [
+      {
+       "industry": "net",
+       "label": "Redes",
+       "href": "/camaras-y-redes-de-pago/hub-de-pagos"
+      }
+     ],
+     "icon": "<svg aria-hidden=\"true\" viewBox=\"0 0 32 32\"><path d=\"M5 8h8m6 0h8M5 24h8m6 0h8M16 11v10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></path><circle cx=\"16\" cy=\"8\" fill=\"none\" r=\"4\" stroke=\"currentColor\" stroke-width=\"2\"></circle><circle cx=\"16\" cy=\"24\" fill=\"none\" r=\"4\" stroke=\"currentColor\" stroke-width=\"2\"></circle></svg>"
+    }
+   ],
+   "legend": [
+    "Operación y atención",
+    "Integración y recaudo",
+    "Conciliación y comisiones"
+   ],
+   "note": "Las soluciones pueden complementarse según las necesidades y el alcance de cada implementación."
+  },
+  "capabilities": {
+   "id": "capacidades",
+   "eyebrow": "CAPACIDADES PARA SU NEGOCIO",
+   "title": "Conecte su operación. Mantenga el control.",
+   "intro": "Las soluciones de BYTE atienden distintas necesidades de su negocio: integrar sistemas, automatizar procesos y dar seguimiento a las transacciones y sus resultados.",
+   "items": [
+    {
+     "icon": "<svg fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.6\" viewBox=\"0 0 32 32\"><rect rx=\"2\" x=\"2\" y=\"3\"></rect><rect rx=\"2\" x=\"22\" y=\"21\"></rect><path d=\"M10 7h10a6 6 0 0 1 6 6v8M6 11v8a6 6 0 0 0 6 6h10\"></path></svg>",
+     "title": "Conecte sus sistemas",
+     "text": "Integre canales, comercios y plataformas existentes para que la información acompañe el recorrido de cada operación."
+    },
+    {
+     "icon": "<svg fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.6\" viewBox=\"0 0 32 32\"><path d=\"M4 7h18M18 3l4 4-4 4M28 25H10M14 21l-4 4 4 4M7 14v4M25 14v4\"></path><circle cx=\"7\" cy=\"7\" r=\"3\"></circle><circle cx=\"25\" cy=\"25\" r=\"3\"></circle></svg>",
+     "title": "Automatice sus procesos",
+     "text": "Configure flujos, reglas y validaciones para reducir la intervención manual y dar continuidad a su operación."
+    },
+    {
+     "icon": "<svg fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.6\" viewBox=\"0 0 32 32\"><rect rx=\"2\" x=\"3\" y=\"4\"></rect><rect rx=\"2\" x=\"18\" y=\"4\"></rect><path d=\"m7 12 2 2 3-4m9 2 2 2 3-4M7 20h4m11 0h3\"></path></svg>",
+     "title": "Concilie con trazabilidad",
+     "text": "Compare registros de distintas fuentes, identifique diferencias y dé seguimiento a su resolución."
+    },
+    {
+     "icon": "<svg fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.6\" viewBox=\"0 0 32 32\"><circle cx=\"6\" cy=\"8\" r=\"3\"></circle><circle cx=\"26\" cy=\"24\" r=\"3\"></circle><path d=\"M9 8h10a6 6 0 0 1 0 12h-6a4 4 0 0 0 0 8h10M16 4v8M12 16v8\"></path></svg>",
+     "title": "Siga cada transacción",
+     "text": "Conozca las etapas, los participantes y los resultados del recorrido para localizar los casos que necesitan atención."
+    },
+    {
+     "icon": "<svg fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.6\" viewBox=\"0 0 32 32\"><path d=\"M4 28V16h5v12M14 28V10h5v18M24 28V4h5v24M3 10l8-6 7 3 9-5\"></path></svg>",
+     "title": "Gestione sus comisiones",
+     "text": "Calcule comisiones según sus planes y acuerdos, con bonificaciones, ajustes y detalle de cada liquidación."
+    }
+   ],
+   "note": "Cada solución aporta capacidades específicas, según la industria y el alcance de su implementación."
+  },
+  "delivery": {
+   "id": "acompanamiento",
+   "eyebrow": "IMPLEMENTACIÓN Y ACOMPAÑAMIENTO",
+   "title": "De la configuración a la operación diaria.",
+   "intro": "Trabajamos con sus equipos para configurar las soluciones, preparar la operación y acompañar su evolución.",
+   "steps": [
+    {
+     "n": "01",
+     "title": "Configurar e integrar",
+     "text": "Definición de parámetros, productos y procesos, integración con los sistemas acordados y apoyo a la migración de información."
+    },
+    {
+     "n": "02",
+     "title": "Probar y capacitar",
+     "text": "Pruebas funcionales y de integración, acompañamiento a la certificación y capacitación de los equipos que operarán las soluciones."
+    },
+    {
+     "n": "03",
+     "title": "Acompañar y evolucionar",
+     "text": "Seguimiento de incidentes, soporte y mantenimiento, con niveles de servicio contratados según las necesidades de su organización."
+    }
+   ]
+  }
+ },
+ "en": {
+  "hero": {
+   "eyebrow": "Software for critical operations",
+   "titleParts": [
+    {
+     "text": "We turn critical projects into successful operations with",
+     "em": false
+    },
+    {
+     "text": "reliable software.",
+     "em": true
+    }
+   ],
+   "lead": "Banking, payment, reconciliation and commission solutions for financial institutions, networks, airlines and telecommunications companies.",
+   "cta": {
+    "label": "Request a demo",
+    "href": "/en#contact"
+   }
+  },
+  "evidence": {
+   "eyebrow": "Lasting experience",
+   "title": "Confidence to operate. The ability to evolve.",
+   "stats": [
+    {
+     "value": "Since 1989",
+     "label": "Developing software"
+    },
+    {
+     "value": "19",
+     "label": "Countries"
+    },
+    {
+     "value": "+75",
+     "label": "Clients"
+    },
+    {
+     "value": "30+ years",
+     "label": "Of relationships with our clients"
+    }
+   ]
+  },
+  "industries": {
+   "id": "industries",
+   "eyebrow": "Industry experience",
+   "title": "Your industry. Our starting point.",
+   "intro": "Select your industry and explore how BYTE can support your operations.",
+   "tiles": [
+    {
+     "href": "/en/financial-institutions",
+     "img": "/assets/industria-finanzas-atencion-v59.webp",
+     "alt": "Financial institutions",
+     "position": "",
+     "title": "Financial institutions",
+     "text": "Core Banking, ERP, channels and reconciliation to connect your institution's operations."
+    },
+    {
+     "href": "/en/payment-networks",
+     "img": "/assets/industria-redes-comercio-azul-v59.webp",
+     "alt": "A person using a phone in a modern store, with subtle connections between institutions and payment methods.",
+     "position": "center center",
+     "title": "Networks, Clearing Houses and Processors",
+     "text": "Transaction interoperability, traceability and reconciliation, with commission management."
+    },
+    {
+     "href": "/en/airlines",
+     "img": "/assets/industria-aerolineas-v59.webp",
+     "alt": "Airlines",
+     "position": "",
+     "title": "Airlines",
+     "text": "Reconciliation of ticket sales payments and settlements, using IATA and BSP information."
+    },
+    {
+     "href": "/en/telecommunications",
+     "img": "/assets/industria-telecom-v59.webp",
+     "alt": "Telecommunications",
+     "position": "",
+     "title": "Telecommunications",
+     "text": "Payment collection connected to your BSS, payment reconciliation and B2B and B2C sales commissions."
+    }
+   ]
+  },
+  "portfolio": {
+   "id": "tablero-soluciones",
+   "eyebrow": "PORTFOLIO OVERVIEW",
+   "title": "Find your solution. See how they work together.",
+   "intro": "Explore BYTE solutions for your industry and learn more about each one.",
+   "kicker": "BYTE · BUSINESS SOLUTIONS",
+   "boardTitle": "Solution ecosystem",
+   "mode": "Portfolio view",
+   "filterLabel": "Filter solutions by industry",
+   "filters": [
+    {
+     "id": "all",
+     "label": "All",
+     "statusLabel": "All industries"
+    },
+    {
+     "id": "bank",
+     "label": "Banking",
+     "statusLabel": "Financial institutions"
+    },
+    {
+     "id": "net",
+     "label": "Networks, Clearing Houses and Processors",
+     "statusLabel": "Networks, Clearing Houses and Processors"
+    },
+    {
+     "id": "air",
+     "label": "Airlines",
+     "statusLabel": "Airlines"
+    },
+    {
+     "id": "tel",
+     "label": "Telecommunications",
+     "statusLabel": "Telecommunications"
+    }
+   ],
+   "statusSuffix": " · Explore each solution in its industry context.",
+   "cards": [
+    {
+     "industries": [
+      "bank"
+     ],
+     "category": "Financial operations",
+     "title": "Core Banking",
+     "text": "Customers, loans, deposits and international operations.",
+     "routesLabel": "Explore Core Banking by industry",
+     "routes": [
+      {
+       "industry": "bank",
+       "label": "Banking",
+       "href": "/en/core-banking"
+      }
+     ],
+     "icon": "<svg focusable=\"false\" viewBox=\"0 0 120 88\"><ellipse cx=\"63\" cy=\"73\" fill=\"#e8edf3\" rx=\"36\" ry=\"5\"></ellipse><path d=\"M41 56C40 34 65 14 91 12c-1 27-20 51-43 52Z\" fill=\"#0f5ba8\"></path><path d=\"M64 21c9-5 18-8 27-9-1 9-4 19-9 27Z\" fill=\"#0b2a55\"></path><circle cx=\"67\" cy=\"37\" fill=\"white\" r=\"10\"></circle><circle cx=\"67\" cy=\"37\" fill=\"#0f5ba8\" r=\"5\"></circle><path d=\"M42 41 27 47l-3 18 19-8M61 62l-6 16 18-3 7-18\" fill=\"#0b2a55\"></path><path d=\"M40 60c-12-1-18 7-21 20 13-3 21-9 20-20\" fill=\"#ffb12b\"></path><path d=\"M35 65c-5 1-8 4-10 9 5-2 8-5 10-9\" fill=\"#fff1c8\"></path><path d=\"m100 20 2-5 2 5 5 2-5 2-2 5-2-5-5-2Z\" fill=\"#ffb12b\"></path></svg>"
+    },
+    {
+     "industries": [
+      "bank"
+     ],
+     "category": "Financial management",
+     "title": "ERP SEF",
+     "text": "Accounting, subledgers and administrative management.",
+     "routesLabel": "Explore ERP SEF by industry",
+     "routes": [
+      {
+       "industry": "bank",
+       "label": "Banking",
+       "href": "/en/financial-erp"
+      }
+     ],
+     "icon": "<svg focusable=\"false\" viewBox=\"0 0 120 88\"><ellipse cx=\"63\" cy=\"74\" fill=\"#e8edf3\" rx=\"40\" ry=\"5\"></ellipse><rect fill=\"#0b2a55\" rx=\"4\" x=\"24\" y=\"47\"></rect><rect fill=\"#0f5ba8\" rx=\"4\" x=\"47\" y=\"35\"></rect><rect fill=\"#0b2a55\" rx=\"4\" x=\"70\" y=\"21\"></rect><path d=\"M20 39 46 23l16 3L95 9\" fill=\"none\" stroke=\"#0f5ba8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"5\"></path><path d=\"m83 9 14-2-3 14\" fill=\"none\" stroke=\"#ffb12b\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"5\"></path><circle cx=\"98\" cy=\"57\" fill=\"#ffb12b\" r=\"13\"></circle><path d=\"M98 49v16M102 51h-6a3 3 0 0 0 0 6h4a3 3 0 0 1 0 6h-6\" fill=\"none\" stroke=\"#0b2a55\" stroke-linecap=\"round\" stroke-width=\"2\"></path></svg>"
+    },
+    {
+     "industries": [
+      "bank"
+     ],
+     "category": "Branch services",
+     "title": "jTeller",
+     "text": "Teller operations, cash, approvals and balancing.",
+     "routesLabel": "Explore jTeller by industry",
+     "routes": [
+      {
+       "industry": "bank",
+       "label": "Banking",
+       "href": "/en/jteller"
+      }
+     ],
+     "icon": "<svg focusable=\"false\" viewBox=\"0 0 120 88\"><ellipse cx=\"61\" cy=\"75\" fill=\"#e8edf3\" rx=\"42\" ry=\"5\"></ellipse><circle cx=\"35\" cy=\"29\" fill=\"#0b2a55\" r=\"11\"></circle><path d=\"M17 59c0-25 36-25 36 0Z\" fill=\"#0f5ba8\"></path><circle cx=\"81\" cy=\"36\" fill=\"#0f5ba8\" r=\"9\"></circle><path d=\"M65 64c0-23 32-23 32 0Z\" fill=\"#0b2a55\"></path><rect fill=\"#0b2a55\" rx=\"5\" x=\"15\" y=\"61\"></rect><path d=\"M54 12h38a7 7 0 0 1 7 7v6a7 7 0 0 1-7 7H68l-10 8v-8h-4a7 7 0 0 1-7-7v-6a7 7 0 0 1 7-7\" fill=\"#ffb12b\"></path><circle cx=\"62\" cy=\"22\" fill=\"#0b2a55\" r=\"2\"></circle><circle cx=\"73\" cy=\"22\" fill=\"#0b2a55\" r=\"2\"></circle><circle cx=\"84\" cy=\"22\" fill=\"#0b2a55\" r=\"2\"></circle></svg>"
+    },
+    {
+     "industries": [
+      "bank"
+     ],
+     "category": "Service locations",
+     "title": "Agent Banking",
+     "text": "Agreements, transactions and network control.",
+     "routesLabel": "Explore Agent Banking by industry",
+     "routes": [
+      {
+       "industry": "bank",
+       "label": "Banking",
+       "href": "/en/agent-banking"
+      }
+     ],
+     "icon": "<svg focusable=\"false\" viewBox=\"0 0 120 88\"><path d=\"M22 19h72l9 21H13Z\" fill=\"#0b2a55\"></path><path d=\"M16 42h80v34H16Z\" fill=\"#0f5ba8\"></path><path d=\"M16 40c4 8 13 8 18 0 4 8 13 8 18 0 4 8 13 8 18 0 4 8 13 8 22 0\" fill=\"none\" stroke=\"white\" stroke-width=\"2\"></path><path d=\"M30 53h18v23H30\" fill=\"white\"></path><path d=\"M85 45c-25 0-21 29 0 41 21-12 25-41 0-41\" fill=\"#ffb12b\"></path><circle cx=\"85\" cy=\"58\" fill=\"white\" r=\"7\"></circle></svg>"
+    },
+    {
+     "industries": [
+      "bank"
+     ],
+     "category": "Lending process",
+     "title": "Loan Origination",
+     "text": "Prequalification, analysis, documentation and disbursement.",
+     "routesLabel": "Explore Loan Origination by industry",
+     "routes": [
+      {
+       "industry": "bank",
+       "label": "Banking",
+       "href": "/en/loan-origination"
+      }
+     ],
+     "icon": "<svg focusable=\"false\" viewBox=\"0 0 120 88\"><rect fill=\"#0f5ba8\" rx=\"7\" x=\"25\" y=\"9\"></rect><path d=\"M37 24h31M37 37h25M37 50h18\" stroke=\"white\" stroke-linecap=\"round\" stroke-width=\"5\"></path><path d=\"m61 66 24-28c6-7 17 2 11 9L72 75l-15 6Z\" fill=\"#ffb12b\"></path><path d=\"m82 42 9 8\" stroke=\"white\" stroke-width=\"2\"></path></svg>"
+    },
+    {
+     "industries": [
+      "bank",
+      "net",
+      "tel"
+     ],
+     "category": "Integration and payment collection",
+     "title": "IMG",
+     "text": "Connections, business flows and transaction control.",
+     "routesLabel": "Explore IMG by industry",
+     "routes": [
+      {
+       "industry": "bank",
+       "label": "Banking",
+       "href": "/en/payment-collection"
+      },
+      {
+       "industry": "net",
+       "label": "Networks",
+       "href": "/en/payment-networks/img"
+      },
+      {
+       "industry": "tel",
+       "label": "Telecommunications",
+       "href": "/en/telecommunications/img"
+      }
+     ],
+     "icon": "<svg focusable=\"false\" viewBox=\"0 0 120 88\"><path d=\"M29 64C6 64 5 35 26 32c2-27 42-31 51-8 27-4 39 38 11 40Z\" fill=\"#0f5ba8\"></path><path d=\"M42 69V42m-9 9 9-10 9 10M70 42v27m-9-9 9 10 9-10\" fill=\"none\" stroke=\"#ffb12b\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"6\"></path></svg>"
+    },
+    {
+     "industries": [
+      "bank",
+      "net",
+      "air",
+      "tel"
+     ],
+     "category": "Reconciliation and traceability",
+     "title": "Consensus",
+     "text": "Record matching, exceptions and transaction tracking.",
+     "routesLabel": "Explore Consensus by industry",
+     "routes": [
+      {
+       "industry": "bank",
+       "label": "Banking",
+       "href": "/en/consensus"
+      },
+      {
+       "industry": "net",
+       "label": "Networks · Reconciliation",
+       "href": "/en/payment-networks/consensus"
+      },
+      {
+       "industry": "net",
+       "label": "Networks · Traceability",
+       "href": "/en/payment-networks/traceability"
+      },
+      {
+       "industry": "air",
+       "label": "Airlines",
+       "href": "/en/airlines/consensus"
+      },
+      {
+       "industry": "tel",
+       "label": "Telecommunications",
+       "href": "/en/telecommunications/consensus"
+      }
+     ],
+     "icon": "<svg focusable=\"false\" viewBox=\"0 0 120 88\"><ellipse cx=\"62\" cy=\"75\" fill=\"#e8edf3\" rx=\"40\" ry=\"5\"></ellipse><path d=\"M20 24c22 0 19 23 40 23M20 66c22 0 19-23 40-23M65 45h31\" fill=\"none\" stroke=\"#0f5ba8\" stroke-linecap=\"round\" stroke-width=\"7\"></path><circle cx=\"20\" cy=\"24\" fill=\"#0b2a55\" r=\"9\"></circle><circle cx=\"20\" cy=\"66\" fill=\"#0b2a55\" r=\"9\"></circle><circle cx=\"72\" cy=\"45\" fill=\"#0b2a55\" r=\"23\"></circle><path d=\"m60 45 8 8 17-18\" fill=\"none\" stroke=\"#ffb12b\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"6\"></path><circle cx=\"105\" cy=\"45\" fill=\"#ffb12b\" r=\"5\"></circle></svg>"
+    },
+    {
+     "industries": [
+      "net",
+      "tel"
+     ],
+     "category": "Commission management",
+     "title": "BCOM",
+     "text": "Plans, agreements, calculations and settlement details.",
+     "routesLabel": "Explore BCOM by industry",
+     "routes": [
+      {
+       "industry": "net",
+       "label": "Networks",
+       "href": "/en/payment-networks/bcom"
+      },
+      {
+       "industry": "tel",
+       "label": "Telecommunications",
+       "href": "/en/telecommunications/bcom"
+      }
+     ],
+     "icon": "<svg aria-hidden=\"true\" viewBox=\"0 0 32 32\"><path d=\"M5 8h8m6 0h8M5 24h8m6 0h8M16 11v10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></path><circle cx=\"16\" cy=\"8\" fill=\"none\" r=\"4\" stroke=\"currentColor\" stroke-width=\"2\"></circle><circle cx=\"16\" cy=\"24\" fill=\"none\" r=\"4\" stroke=\"currentColor\" stroke-width=\"2\"></circle></svg>"
+    },
+    {
+     "industries": [
+      "net"
+     ],
+     "category": "IMG + Consensus",
+     "title": "Payment Hub",
+     "text": "Transaction flows and reconciliation in one integrated solution.",
+     "routesLabel": "Explore Payment Hub by industry",
+     "routes": [
+      {
+       "industry": "net",
+       "label": "Networks",
+       "href": "/en/payment-networks/payment-hub"
+      }
+     ],
+     "icon": "<svg aria-hidden=\"true\" viewBox=\"0 0 32 32\"><path d=\"M5 8h8m6 0h8M5 24h8m6 0h8M16 11v10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></path><circle cx=\"16\" cy=\"8\" fill=\"none\" r=\"4\" stroke=\"currentColor\" stroke-width=\"2\"></circle><circle cx=\"16\" cy=\"24\" fill=\"none\" r=\"4\" stroke=\"currentColor\" stroke-width=\"2\"></circle></svg>"
+    }
+   ],
+   "legend": [
+    "Operations and service",
+    "Integration and payment collection",
+    "Reconciliation and commissions"
+   ],
+   "note": "Solutions can work together according to the needs and scope of each implementation."
+  },
+  "capabilities": {
+   "id": "capacidades",
+   "eyebrow": "CAPABILITIES FOR YOUR BUSINESS",
+   "title": "Connect your operations. Stay in control.",
+   "intro": "BYTE solutions address different business needs: integrating systems, automating processes and tracking transactions and their results.",
+   "items": [
+    {
+     "icon": "<svg fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.6\" viewBox=\"0 0 32 32\"><rect rx=\"2\" x=\"2\" y=\"3\"></rect><rect rx=\"2\" x=\"22\" y=\"21\"></rect><path d=\"M10 7h10a6 6 0 0 1 6 6v8M6 11v8a6 6 0 0 0 6 6h10\"></path></svg>",
+     "title": "Connect your systems",
+     "text": "Integrate channels, merchants and existing platforms so information follows each transaction throughout its journey."
+    },
+    {
+     "icon": "<svg fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.6\" viewBox=\"0 0 32 32\"><path d=\"M4 7h18M18 3l4 4-4 4M28 25H10M14 21l-4 4 4 4M7 14v4M25 14v4\"></path><circle cx=\"7\" cy=\"7\" r=\"3\"></circle><circle cx=\"25\" cy=\"25\" r=\"3\"></circle></svg>",
+     "title": "Automate your processes",
+     "text": "Configure flows, rules and validations to reduce manual work and keep your operations running."
+    },
+    {
+     "icon": "<svg fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.6\" viewBox=\"0 0 32 32\"><rect rx=\"2\" x=\"3\" y=\"4\"></rect><rect rx=\"2\" x=\"18\" y=\"4\"></rect><path d=\"m7 12 2 2 3-4m9 2 2 2 3-4M7 20h4m11 0h3\"></path></svg>",
+     "title": "Reconcile with traceability",
+     "text": "Compare records from different sources, identify exceptions and track their resolution."
+    },
+    {
+     "icon": "<svg fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.6\" viewBox=\"0 0 32 32\"><circle cx=\"6\" cy=\"8\" r=\"3\"></circle><circle cx=\"26\" cy=\"24\" r=\"3\"></circle><path d=\"M9 8h10a6 6 0 0 1 0 12h-6a4 4 0 0 0 0 8h10M16 4v8M12 16v8\"></path></svg>",
+     "title": "Track each transaction",
+     "text": "See the stages, participants and outcomes of each transaction to locate cases that need attention."
+    },
+    {
+     "icon": "<svg fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.6\" viewBox=\"0 0 32 32\"><path d=\"M4 28V16h5v12M14 28V10h5v18M24 28V4h5v24M3 10l8-6 7 3 9-5\"></path></svg>",
+     "title": "Manage your commissions",
+     "text": "Calculate commissions based on your plans and agreements, with bonuses, adjustments and settlement details."
+    }
+   ],
+   "note": "Each solution provides specific capabilities according to your industry and implementation scope."
+  },
+  "delivery": {
+   "id": "acompanamiento",
+   "eyebrow": "IMPLEMENTATION AND SUPPORT",
+   "title": "From configuration to daily operations.",
+   "intro": "We work with your teams to configure solutions, prepare operations and support their evolution.",
+   "steps": [
+    {
+     "n": "01",
+     "title": "Configure and integrate",
+     "text": "Define parameters, products and processes, integrate agreed systems and support data migration."
+    },
+    {
+     "n": "02",
+     "title": "Test and train",
+     "text": "Functional and integration testing, support for acceptance testing and training for the teams who will operate the solutions."
+    },
+    {
+     "n": "03",
+     "title": "Support and evolve",
+     "text": "Incident tracking, support and maintenance, with service levels agreed according to your organization's needs."
+    }
+   ]
+  }
+ }
+}

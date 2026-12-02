@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>BYTE | Software para operaciones críticas</title>
+  <base href="/" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b2a55" />
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+</head>
+<body>
+  <!--
+    Netlify Forms (SOLO si el sitio se publica en Netlify; ver README): como el formulario real se dibuja en
+    tiempo de ejecución, Netlify necesita este formulario estático para detectarlo. Debe llevar los mismos
+    nombres de campo que ContactForm.
+  -->
+  <form name="contacto-byte" data-netlify="true" netlify-honeypot="bot-field" hidden>
+    <input name="bot-field" /><input name="idioma" /><input name="form-name" /><input name="pagina" />
+    <input name="industria_origen" /><input name="producto_origen" /><input name="boton_origen" />
+    <input name="nombre" /><input name="email" /><input name="prefijo" /><input name="telefono" />
+    <input name="industria" /><input name="interes" /><textarea name="mensaje"></textarea><input name="acepta-politica" />
+  </form>
+  <byte-root></byte-root>
+</body>
+</html>
