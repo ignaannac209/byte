@@ -60,7 +60,7 @@ import { Lang } from '../models';
               <span class="tile-photo"><img [src]="t.img" [alt]="t.alt" loading="lazy" decoding="async" [style.object-position]="t.position || null" /></span>
               <span class="tile-copy">
                 <span><h3>{{ t.title }}</h3><p>{{ t.text }}</p></span>
-                <span class="tile-arrow" aria-hidden="true">↗</span>
+                <span class="tile-arrow" aria-hidden="true">↗︎</span>
               </span>
             </a>
           }
@@ -99,7 +99,7 @@ import { Lang } from '../models';
                 <p>{{ c.text }}</p>
                 <div class="board-routes" role="group" [attr.aria-label]="c.routesLabel">
                   @for (r of routesFor(c); track r.href) {
-                    <a [byteHref]="r.href">{{ r.label }} <span aria-hidden="true">↗</span></a>
+                    <a [byteHref]="r.href">{{ r.label }} <span aria-hidden="true">↗︎</span></a>
                   }
                 </div>
               </article>
