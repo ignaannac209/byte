@@ -5,7 +5,6 @@ export interface SearchHit { title: string; href: string; description: string; }
 
 const norm = (v: string) => v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
 
-/** Buscador local sobre las páginas reales del sitio (título + meta descripción). */
 export function searchSite(query: string, lang: Lang): SearchHit[] {
   const q = norm(query);
   if (q.length < 2) return [];

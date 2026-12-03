@@ -1,6 +1,5 @@
 import { Routes } from '@angular/router';
 
-/** Rutas generadas a partir de las páginas del sitio estático. Se conservan las URL originales. */
 export const routes: Routes = [
   { path: 'aerolineas/consensus', title: "Consensus | Conciliación de pagos para aerolíneas | BYTE", data: { path: '/aerolineas/consensus' }, loadComponent: () => import('./pages/page').then((m) => m.PageComponent) },
   { path: 'aerolineas', title: "Soluciones para aerolíneas | BYTE", data: { path: '/aerolineas' }, loadComponent: () => import('./pages/page').then((m) => m.PageComponent) },

@@ -9,7 +9,6 @@ export const PAGES = pagesJson as unknown as Page[];
 export const HOME = homeJson as unknown as Record<Lang, HomeData>;
 export const PHONE_COUNTRIES = phoneJson as unknown as PhoneCountries;
 
-/** Textos de interfaz que existen en el sitio actual (ES/EN). */
 export const UI: Record<Lang, { skip: string; home: string }> = {
   es: { skip: 'Saltar al contenido', home: '/' },
   en: { skip: 'Skip to content', home: '/en' },

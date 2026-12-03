@@ -7,7 +7,6 @@ import { searchSite } from '../core/site-search';
 import { CHROME, pageByPath } from '../content';
 import { Lang } from '../models';
 
-/** Textos nuevos de interfaz del buscador (no existen en el sitio actual): revisar con el equipo de contenido. */
 const SEARCH_UI: Record<Lang, { open: string; label: string; placeholder: string; none: string; found: (n: number) => string }> = {
   es: { open: 'Buscar', label: 'Buscar en el sitio', placeholder: 'Buscar solución o industria', none: 'Sin resultados', found: (n) => `${n} resultado${n === 1 ? '' : 's'}` },
   en: { open: 'Search', label: 'Search the site', placeholder: 'Search solutions or industries', none: 'No results', found: (n) => `${n} result${n === 1 ? '' : 's'}` },
@@ -130,7 +129,6 @@ export class Header {
   });
 
   constructor() {
-    // Cierra todo al navegar.
     effect(() => {
       this.url();
       this.menuOpen.set(false);

@@ -1,12 +1,6 @@
 import { Directive, HostListener, computed, inject, input } from '@angular/core';
 import { Router } from '@angular/router';
 
-/**
- * Enlaces internos y externos con una sola directiva.
- * - Rutas internas ("/jteller", "/en#contact") conservan un href real (clic derecho, nueva pestaña)
- *   y navegan con el Router sin recargar.
- * - mailto:, tel: y https:// funcionan como enlaces normales.
- */
 @Directive({
   selector: 'a[byteHref]',
   host: {
@@ -23,10 +17,6 @@ export class ByteHref {
   protected readonly external = computed(() => !(this.byteHref() ?? '/').startsWith('/'));
   protected readonly isHttp = computed(() => /^https?:/.test(this.byteHref() ?? ''));
 
-  /**
-   * Abre el cliente de correo (mailto). Si el equipo no tiene uno configurado la página no pierde el foco,
-   * y entonces se abre Gmail con el mensaje nuevo dirigido al mismo correo.
-   */
   private openMail(href: string): void {
     const to = href.slice(7).split('?')[0];
     setTimeout(() => {

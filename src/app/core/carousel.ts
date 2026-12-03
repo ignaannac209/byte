@@ -9,13 +9,6 @@ const T: Record<Lang, { prev: string; next: string; go: (n: number) => string; l
 const ARROW_L = 'M15 5l-7 7 7 7';
 const ARROW_R = 'M9 5l7 7-7 7';
 
-/**
- * Carrusel deslizable (scroll-snap) con flechas y puntos.
- * - mode="scroll": en escritorio/tablet los hijos usan la grilla de `trackClass`; en móvil (≤ 760 px) pasan a carrusel.
- * - mode="cover": carrusel en todos los tamaños, con la tarjeta central destacada y las laterales atenuadas.
- * - autoplayMs > 0: avanza solo; se detiene al pasar el mouse o enfocar, con la pestaña oculta, fuera de pantalla,
- *   con "reducir movimiento" activo o con el botón de pausa.
- */
 @Component({
   selector: 'byte-carousel',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -98,7 +91,6 @@ export class Carousel implements AfterViewInit {
   ngAfterViewInit(): void {
     const el = this.track().nativeElement;
     this.recount(false);
-    // Si cambian las tarjetas (p. ej. filtro del portafolio) se recalcula y se vuelve a la primera.
     this.mutations = new MutationObserver(() => this.recount(true));
     this.mutations.observe(el, { childList: true });
 
@@ -113,7 +105,6 @@ export class Carousel implements AfterViewInit {
     }
   }
 
-  /** Solo el foco de teclado detiene el avance; el clic con el mouse deja el foco en el botón y no debe frenarlo. */
   protected onFocusIn(e: FocusEvent): void {
     this.focused = (e.target as HTMLElement).matches(':focus-visible');
   }
@@ -137,7 +128,6 @@ export class Carousel implements AfterViewInit {
     for (let k = 0; k < kids.length; k++) kids[k].classList.toggle('is-active', k === i);
   }
 
-  /** Avanza o retrocede; en modo "cover" da la vuelta al llegar a los extremos. */
   protected step(delta: number): void {
     const n = this.count();
     const next = this.index() + delta;

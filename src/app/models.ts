@@ -1,5 +1,3 @@
-/** Tipos de los datos migrados desde el sitio estático de BYTE (src/app/data/*.json). */
-
 export type Lang = 'es' | 'en';
 
 export interface Link { label: string; href: string | null; }

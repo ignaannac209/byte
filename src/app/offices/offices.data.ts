@@ -5,9 +5,7 @@ export interface Office {
   city: string;
   country: Record<Lang, string>;
   address: string;
-  /** Formato Mapbox: [longitud, latitud]. */
   coordinates: [number, number];
-  /** true = dirección exacta (zoom cercano); false = ubicación de referencia central. */
   precise: boolean;
 }
 

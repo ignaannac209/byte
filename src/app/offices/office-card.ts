@@ -63,7 +63,6 @@ export class OfficeCard implements AfterViewInit {
       console.warn('[Mapbox] Falta environment.mapboxToken (token público "pk."). Ver README.');
       return;
     }
-    // Mapbox cobra por "map load": solo se inicializa el mapa cuando la tarjeta está por entrar en pantalla.
     this.observer = new IntersectionObserver(
       (entries) => {
         if (entries.some((e) => e.isIntersecting)) {
