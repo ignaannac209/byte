@@ -26,7 +26,7 @@ import { Lang } from '../models';
         <div class="actions"><a class="btn btn-primary" [byteHref]="h.hero.cta.href">{{ h.hero.cta.label }}</a></div>
        </div>
        <figure class="hero-photo">
-         <img src="/assets/byte-edificio.webp" [alt]="lang() === 'en' ? 'Corporate building with a glass facade' : 'Edificio corporativo con fachada de vidrio'" width="1600" height="1129" fetchpriority="high" />
+         <img src="/assets/byte-inicio.png" [alt]="lang() === 'en' ? 'BYTE corporate building' : 'Edificio corporativo de BYTE'" width="720" height="960" fetchpriority="high" />
        </figure>
       </div>
     </section>
